@@ -64,7 +64,7 @@ The `Task` class is the code representation of a Task. A Task is an individual a
 ## Step
 
 ### Details
-Steps are optional increments labeled to complete a task.
+The `Step` class is our code representation of Steps. Steps are optional increments labeled for any given task.
 
 ### Properties
 + `Name`
