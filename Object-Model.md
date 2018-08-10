@@ -19,7 +19,7 @@ Project is the overall goal to be accomplished. It contains all relevant informa
 
 ### Properties
 + Name
-+ List<Sprint>
++ `List<Sprint>`
 + Requirements
 + Description
 + ID
