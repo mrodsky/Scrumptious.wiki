@@ -15,7 +15,7 @@
 ## Project
 
 ### Details
-The `Project` class is our code representation of a project. A Project is the overall goal to be accomplished. It contains all relevant information users would need to work on a project. 
+The `Project` class is the code representation of a project. A Project is the overall goal to be accomplished. It contains all relevant information users would need to work on a project. 
 
 ### Properties
 + `Name`
@@ -41,7 +41,7 @@ The `Sprint` class is the code representation of a Sprint. Sprints are periods o
 ## Backlog
 
 ### Details
-The `Backlog` class is our code representation of a Backlog. Backlog is a set of tasks. It will contain a log of tasks to complete a sprint.
+The `Backlog` class is the code representation of a Backlog. Backlog is a set of tasks. It will contain a log of tasks to complete a sprint.
 
 ### Properties
 + `List<Task>`
@@ -64,7 +64,7 @@ The `Task` class is the code representation of a Task. A Task is an individual a
 ## Step
 
 ### Details
-The `Step` class is our code representation of Steps. Steps are optional increments labeled for any given task.
+The `Step` class is the code representation of Steps. Steps are optional increments labeled for any given task.
 
 ### Properties
 + `Name`
