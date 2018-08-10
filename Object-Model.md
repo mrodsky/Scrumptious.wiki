@@ -3,7 +3,7 @@
 ## User
 
 ### Details
-User class is out in code representation of our users. Users will be able to be assigned task to work on.
+`User` class is the code representation of users. Users will can be assigned or select a task to work on.
 
 ### Properties
 + `Role`
@@ -15,7 +15,7 @@ User class is out in code representation of our users. Users will be able to be 
 ## Project
 
 ### Details
-Project is the overall goal to be accomplished. It contains all relevant information necessary to complete a goal step by step.
+The `Project` class is our code representation of a project. A Project is the overall goal to be accomplished. It contains all relevant information users would need to work on a project. 
 
 ### Properties
 + `Name`
@@ -27,7 +27,7 @@ Project is the overall goal to be accomplished. It contains all relevant informa
 ## Sprint
 
 ### Details
-Sprints are periods of time for which a specific set of tasks is attempted to be completed.
+The `Sprint` class is the code representation of a Sprint. Sprints are periods of time where attempts are made to complete specific tasks. 
 
 ### Properties
 + `Name`
@@ -41,7 +41,7 @@ Sprints are periods of time for which a specific set of tasks is attempted to be
 ## Backlog
 
 ### Details
-Backlog is a set of task. It will contain all steps to complete a sprint.
+The `Backlog` class is our code representation of a Backlog. Backlog is a set of tasks. It will contain a log of tasks to complete a sprint.
 
 ### Properties
 + `List<Task>`
@@ -50,7 +50,7 @@ Backlog is a set of task. It will contain all steps to complete a sprint.
 ## Task
 
 ### Details
-A Task is an individual step to completing a sprint.
+The `Task` class is the code representation of a Task. A Task is an individual assignment contained in the backlog. to completing a sprint.
  
 ### Properties
 + `Name`
