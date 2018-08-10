@@ -6,11 +6,11 @@
 User class is out in code representation of our users. Users will be able to be assigned task to work on.
 
 ### Properties
-+ Role
-+ Name 
-+ Email
-+ Task
-+ ID
++ `Role`
++ `Name `
++ `Email`
++ `Task`
++ `ID`
 
 ## Project
 
@@ -18,11 +18,11 @@ User class is out in code representation of our users. Users will be able to be 
 Project is the overall goal to be accomplished. It contains all relevant information necessary to complete a goal step by step.
 
 ### Properties
-+ Name
++` Name`
 + `List<Sprint>`
-+ Requirements
-+ Description
-+ ID
++ `Requirements`
++ `Description`
++ `ID`
 
 ## Sprint
 
@@ -30,12 +30,12 @@ Project is the overall goal to be accomplished. It contains all relevant informa
 Sprints are periods of time for which a specific set of tasks is attempted to be completed.
 
 ### Properties
-+ Name
-+ Date
-+ Requirements
-+ Description
-+ Backlog
-+ ID
++ `Name`
++ `Date`
++ `Requirements`
++ `Description`
++ `Backlog`
++ `ID`
 
 
 ## Backlog
@@ -44,8 +44,8 @@ Sprints are periods of time for which a specific set of tasks is attempted to be
 Backlog is a set of task. It will contain all steps to complete a sprint.
 
 ### Properties
-+ List<Task>
-+ ID
++ `List<Task>`
++ `ID`
 
 ## Task
 
@@ -53,13 +53,13 @@ Backlog is a set of task. It will contain all steps to complete a sprint.
 A Task is an individual step to completing a sprint.
  
 ### Properties
-+ Name
-+ Description
-+ Requirments
-+ Boolean
-+ List<Step>
-+ User
-+ ID
++ `Name`
++ `Description`
++ `Requirements`
++ `Boolean`
++ `List<Step>`
++ `User`
++ `ID`
 
 ## Step
 
@@ -67,7 +67,7 @@ A Task is an individual step to completing a sprint.
 Steps are optional increments labeled to complete a task.
 
 ### Properties
-+ Name
-+ Description
-+ Boolean
-+ ID
++ `Name`
++ `Description`
++ `Boolean`
++ `ID`
