@@ -18,7 +18,7 @@ User class is out in code representation of our users. Users will be able to be 
 Project is the overall goal to be accomplished. It contains all relevant information necessary to complete a goal step by step.
 
 ### Properties
-+` Name`
++ `Name`
 + `List<Sprint>`
 + `Requirements`
 + `Description`
